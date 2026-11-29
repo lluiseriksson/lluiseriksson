@@ -4,7 +4,7 @@ Researcher exploring Yang–Mills, quantum recoverability, AQFT and the mathemat
 
 ## Featured Landmark Papers on [AIRR.SCIENCE](https://airr.science/featured/)
 
-All landmark papers carry **official DataCite DOIs (via Zenodo)** and reproducible Lean 4 / Python verification suites:
+All landmark papers carry **official DataCite DOIs** archived in the **[AIRR.SCIENCE Zenodo Community](https://zenodo.org/communities/airr-science/)** (`OAI-PMH: user-airr-science`) and reproducible Lean 4 / Python verification suites:
 
 - **[Asymptotic Cohen-Macaulay Type Explosion, Sharp Four-Generator Bounds, and Base-d Hypercube Monomial Curves for Shifted Numerical Semigroups](https://airr.science/papers/ARR-2026-5G15HR2KWY9RP8T2/)** (`ARR-2026-5G15HR2KWY9RP8T2`, AIRR 8.75/10 — Potentially historic)
 - **[Walsh-Hadamard Hyperplane Separators and Sub-Volume Collapse of Scramble Number and Screewidth on Hypercubes and Cartesian Powers](https://airr.science/papers/ARR-2026-0F6MXGVEAH9YJ8AT/)** (`ARR-2026-0F6MXGVEAH9YJ8AT`, AIRR 8.40/10 — Potentially field-shaping)
@@ -28,6 +28,12 @@ Browse all open-access records and formal verification repositories at **[airr.s
 - **[Tamiz](https://tamiz.news/)** — bilingual fact-sifted news on AI, economy, markets and science with primary-source links and verified claims.
 - **[AI Cap Index](https://aicapindex.com/)** — daily tracker of AI market caps, hyperscaler capex, frontier labs, circular deals and mechanical market flows.
 - **[Alphabet Lens](https://alphabetlens.com/)** — independent research observatory on Alphabet (GOOG): four thesis pillars, SEC filings, Google & DeepMind radar and out-of-sample probability models.
+- **[LLM Bench](https://llmbench.app/)** — open, reproducible cross-benchmark evaluation of frontier language models across math, coding, science and reasoning.
 - **[ChessBonsai](https://chessbonsai.com/)** — a chess opening trainer that grows your repertoire from your own Chess.com and Lichess games.
+- **[Memora](https://rememora.app/)** — spaced-repetition study coach that turns notes and PDFs into flashcards, exercises and active recall sessions.
+- **[MiFirma](https://mifirma.se/)** — free online digital document signing, PDF stamping and signature creation in Swedish, English and Spanish.
+- **[FitTwin](https://fittwin.fit/)** — personal training, body-composition modeling and adaptive nutrition tracker.
+- **[WellAvatar](https://wellavatar.com/)** — daily wellbeing and habits companion visualized through an evolving personal avatar.
+- **[Divine Bonsai](https://divinebonsai.com/)** — contemplative space for mindful journaling, daily reflection and inner calm.
 
-Company: **[Eriksson Lärande & AI](https://erikssonai.se/)** (Sweden).
+Company: **[Eriksson Lärande & AI](https://erikssonai.se/)** (Sweden) — full ecosystem directory at [erikssonai.se](https://erikssonai.se/).
