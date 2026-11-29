@@ -1,8 +1,10 @@
 # Lluis Eriksson
 
-Researcher exploring Yang–Mills, quantum recoverability, AQFT and the mathematics of reality, one reproducible proof-map at a time. ORCID: [0009-0006-7494-9040](https://orcid.org/0009-0006-7494-9040).
+Researcher exploring Yang–Mills, quantum recoverability, AQFT and the mathematics of reality, one reproducible proof-map at a time.
 
 ## Featured Landmark Papers on [AIRR.SCIENCE](https://airr.science/featured/)
+
+All landmark papers carry **official DataCite DOIs (via Zenodo)** and reproducible Lean 4 / Python verification suites:
 
 - **[Asymptotic Cohen-Macaulay Type Explosion, Sharp Four-Generator Bounds, and Base-d Hypercube Monomial Curves for Shifted Numerical Semigroups](https://airr.science/papers/ARR-2026-5G15HR2KWY9RP8T2/)** (`ARR-2026-5G15HR2KWY9RP8T2`, AIRR 8.75/10 — Potentially historic)
 - **[Walsh-Hadamard Hyperplane Separators and Sub-Volume Collapse of Scramble Number and Screewidth on Hypercubes and Cartesian Powers](https://airr.science/papers/ARR-2026-0F6MXGVEAH9YJ8AT/)** (`ARR-2026-0F6MXGVEAH9YJ8AT`, AIRR 8.40/10 — Potentially field-shaping)
